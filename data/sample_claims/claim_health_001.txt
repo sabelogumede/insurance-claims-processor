@@ -1,0 +1,76 @@
+HEALTH INSURANCE CLAIM FORM
+
+Patient/Claimant Details:
+Full Name: Dr. Sipho Ndlovu
+ID Number: 8504125678089
+Policy Number: ZAHLTH456789
+Date of Birth: 1985-04-12
+Contact Number: +27 83 765 4321
+Email: sipho.ndlovu@example.co.za
+Address: 78 Rhodes Avenue, Newlands, Cape Town, 7700
+
+Claim Type: Health
+Medical Service Provider: Groote Schuur Hospital, Cape Town
+Date of Service: 2025-11-25
+Admission Date: 2025-11-25
+Discharge Date: 2025-11-27
+
+Medical Condition/Reason for Claim:
+Emergency appendectomy due to acute appendicitis
+
+Detailed Description:
+On November 25, 2025, I experienced severe abdominal pain and was rushed to Groote Schuur Hospital emergency room. After examination and CT scan, I was diagnosed with acute appendicitis requiring immediate surgical intervention. 
+
+Emergency appendectomy surgery was performed on the same day by Dr. Zanele Mbatha (Surgeon - Registration No. MP123456). The surgery was successful with no complications. I remained in hospital for post-operative observation and recovery for 48 hours before being discharged on November 27, 2025.
+
+Medical Procedures:
+1. Emergency room consultation and triage
+2. CT scan (abdominal)
+3. Blood tests (full blood count, inflammatory markers)
+4. Appendectomy (laparoscopic surgery)
+5. General anesthesia
+6. Post-operative care (48-hour hospital stay)
+7. Post-operative medications
+
+Treating Physicians:
+- Dr. Johan Pretorius (Emergency Medicine) - MP098765
+- Dr. Zanele Mbatha (General Surgeon) - MP123456
+- Dr. Ayanda Mkhize (Anesthesiologist) - MP234567
+
+Medical Costs:
+- Emergency room fees: R 3,500
+- CT scan: R 4,200
+- Laboratory tests: R 1,800
+- Surgical fees: R 35,000
+- Anesthesia: R 8,500
+- Hospital accommodation (2 nights, semi-private): R 12,000
+- Medications and supplies: R 3,200
+- Post-operative consultations: R 2,500
+
+Total Claim Amount: R 70,700
+
+Attached Documents:
+- Hospital admission records
+- Surgical report
+- CT scan results
+- Laboratory test results
+- Discharge summary
+- Itemized hospital invoice
+- Prescription records
+- Doctor's certificates
+
+Pre-Authorization:
+Pre-authorization reference number: PA-2025-11-25-8976
+Approved by: Cape Medical Scheme Authorization Center
+Authorization date: 2025-11-25
+
+I certify that the information provided is accurate and that the medical services claimed were medically necessary.
+
+Patient Signature: Dr. Sipho Ndlovu
+Date: 2025-11-28
+
+Medical Provider Stamp:
+Groote Schuur Hospital
+Main Road, Observatory, Cape Town, 7925
+Tel: 021 404 9111
+Provider Number: GSH-001

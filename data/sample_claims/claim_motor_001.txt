@@ -1,0 +1,41 @@
+INSURANCE CLAIM FORM
+
+Claimant Information:
+Name: Thabo Mthembu
+Policy Number: ZA12345678
+Contact Number: +27 82 456 7890
+Email: thabo.mthembu@example.co.za
+
+Claim Details:
+Claim Type: Motor
+Incident Date: 2025-10-15
+Incident Location: N1 Highway, Johannesburg, Gauteng
+
+Incident Description:
+I was driving southbound on the N1 Highway near the Buccleuch interchange when another vehicle failed to stop at a red traffic light and collided with the driver's side of my vehicle. The collision occurred at approximately 14:30. The other driver admitted fault at the scene, and we exchanged details. JMPD officers attended the scene and issued a case number AR-2025-1015-4567.
+
+Damage Assessment:
+- Front left door completely caved in
+- Front left fender damaged
+- Side mirror broken
+- Scratches along driver's side
+- Front bumper cracked
+
+Estimated Claim Amount: R 45,000
+
+Witnesses:
+- Officer Ntombi Dlamini (JMPD Badge #2345)
+- Sarah van der Merwe (Passenger in other vehicle) - 076 234 5678
+
+Police Case Number: AR-2025-1015-4567
+
+Supporting Documents:
+- Photos of damage (attached)
+- Police report (attached)
+- Other driver's details (attached)
+
+Declaration:
+I declare that the information provided above is true and accurate to the best of my knowledge.
+
+Signed: Thabo Mthembu
+Date: 2025-10-16
